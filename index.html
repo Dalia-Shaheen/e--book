@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>عالم الحيوان</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Changa:wght@400;700;900&family=Tajawal:wght@500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+    <div class="top-bar">
+        <div>
+            <button class="icon-btn" onclick="openModal('specsModal')" title="توصيف المشروع"><i class="fas fa-list-check"></i></button>
+            <button class="icon-btn" onclick="openModal('profileModal')" title="بيانات الطالبة"><i class="fas fa-id-card"></i></button>
+        </div>
+        <div>
+            <button class="icon-btn" onclick="toggleTheme()" title="تغيير الوضع"><i id="themeIcon" class="fas fa-sun"></i></button>
+            <button class="icon-btn" onclick="toggleSound()" title="كتم/تشغيل الصوت"><i id="soundIcon" class="fas fa-volume-up"></i></button>
+        </div>
+    </div>
+
+    <div class="scene">
+        <div class="book" id="theBook">
+            
+            <div class="page" id="p1">
+                <div style="font-family:'Luckiest Guy'; opacity:0.7; font-size:1.2rem; color:#333;">ANIMAL KINGDOM</div>
+                <div class="cover-title-v1">عالم<br>الحيوان</div>
+                <div class="cover-emojis">🦁🌳🦒</div>
+                <p class="cover-subtitle-tag" style="opacity:1;">رحلة استكشافية ممتعة</p>
+                
+                <button class="start-btn" onclick="startJourney()">ابدأ الرحلة <i class="fas fa-paw"></i></button>
+            </div>
+
+            <div class="page" id="p2">
+                <h2>ملك الغابة الشجاع</h2>
+                <div class="story-img-container">
+                    <img src="image/lion.png" class="story-img" alt="أسد كرتوني">
+                </div>
+                <p id="txt2">في قلب الغابة الكثيفة، يعيش الأسد القوي. إنه يحمي عائلته بصوت زئيره القوي ويحب اللعب مع صغاره الأشبال في الشمس.</p>
+            </div>
+
+            <div class="page" id="p3">
+                <h2>العملاق اللطيف</h2>
+                <div class="story-img-container">
+                    <img src="image/feel.png" class="story-img" alt="فيل كرتوني">
+                </div>
+                <p id="txt3">وهذا هو الفيل، أضخم حيوان على اليابسة. يستخدم خرطومه الطويل بذكاء لشرب الماء، ورش جسمه، وحمل الأشياء الثقيلة.</p>
+            </div>
+
+            <div class="page" id="p4">
+                <h2>الثعلب الماكر</h2>
+                <div class="story-img-container">
+                    <img src="image/celvar.png" class="story-img" alt="ثعلب كرتوني">
+                </div>
+                <p id="txt4">انظروا إلى هذا الثعلب ذو الفرو البرتقالي الجميل! إنه معروف بذكائه ومكره، ويعيش في جحور تحت الأرض ليختبئ.</p>
+            </div>
+
+             <div class="page" id="p5">
+                <h2>الزرافة الطويلة</h2>
+                <div class="story-img-container">
+                    <img src="image/gerafe.png" class="story-img" alt="زرافة كرتونية">
+                </div>
+                <p id="txt5">يا لها من رقبة طويلة! الزرافة هي أطول حيوان في العالم، وتستخدم طولها لتأكل أوراق الأشجار العالية التي لا يصل إليها أحد غيرها.</p>
+            </div>
+
+            <div class="page" id="p6">
+                <h2>الفهد السريع</h2>
+                <div class="story-img-container">
+                    <img src="image/fahd.png" class="story-img" alt="فهد كرتوني">
+                </div>
+                <p id="txt6">الفهد هو أسرع حيوان على الأرض. جسمه المرقط يساعده على الاختباء، وسرعته المذهلة تساعده في الصيد.</p>
+            </div>
+
+            <div class="page" id="p7">
+                <h2>أعماق البحار الزرقاء</h2>
+                <div class="story-img-container">
+                    <img src="image/sea.png" class="story-img" style="object-position: center bottom;" alt="حياة بحرية">
+                </div>
+                <p id="txt7">في البحر الواسع، تسبح الأسماك الملونة والدلافين الذكية التي تحب القفز. البحر عالم مليء بالأسرار والمخلوقات العجيبة.</p>
+            </div>
+
+            <div class="page" id="p8">
+                <h2>في السماء العالية</h2>
+                <div class="story-img-container">
+                    <img src="image/babaghaa.png" class="story-img" alt="طيور في السماء">
+                </div>
+                <p id="txt8">انظر للأعلى! الطيور تحلق بأجنحتها الملونة بحرية. الببغاء يقلد الأصوات، والنسر الحاد البصر يرى كل شيء من مسافات بعيدة.</p>
+            </div>
+
+            <div class="page" id="p9">
+                <h2>لنكن أصدقاء للبيئة</h2>
+                <div class="story-img-container">
+                    <img src="image/Gemini_Generated_Image_w8nddfw8nddfw8nd.png" class="story-img" alt="مجموعة حيوانات">
+                </div>
+                <p id="txt9">يجب أن نكون لطفاء مع كل الحيوانات، ولا نلوث بيئتها في الغابة أو البحر. فهي تشاركنا العيش على هذا الكوكب الجميل.</p>
+            </div>
+
+            <div class="page" id="p10">
+                <h2 class="animate-title">شاهد وتعلم 📺</h2>
+                <div style="width: 100%; height: 300px; background: #000; border-radius: 20px; overflow: hidden; border: 4px solid var(--primary-color); box-shadow: 0 10px 25px rgba(0,0,0,0.3);">
+                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/8lBR1hK3yzk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p style="margin-top: 20px;" class="animate-text">استمتع بهذا الفيديو القصير لتعلم المزيد عن أصوات وأسماء الحيوانات المختلفة.</p>
+            </div>
+
+            <div class="page" id="p11">
+                <div class="game-area">
+                    <h2 style="margin:0;">تحدي: أين أعيش؟ 🎮</h2>
+                    <div>
+                        <div class="score-board">النقاط: <span id="scoreVal">0</span> / 8</div>
+                    </div>
+                    
+                    <div id="activeGame">
+                        <div class="bins-container">
+                            <div class="game-bin land" data-type="land">
+                                <i class="fas fa-tree"></i>
+                                <span>الغابة</span>
+                            </div>
+                            <div class="game-bin sea" data-type="sea">
+                                <i class="fas fa-water"></i>
+                                <span>البحر</span>
+                            </div>
+                        </div>
+
+                        <div class="items-container" id="gameItems">
+                            <div class="game-item" draggable="true" data-type="land" title="أسد">🦁</div>
+                            <div class="game-item" draggable="true" data-type="sea" title="سمكة">🐠</div>
+                            <div class="game-item" draggable="true" data-type="land" title="فيل">🐘</div>
+                            <div class="game-item" draggable="true" data-type="sea" title="أخطبوط">🐙</div>
+                            <div class="game-item" draggable="true" data-type="land" title="زرافة">🦒</div>
+                            <div class="game-item" draggable="true" data-type="sea" title="دولفين">🐬</div>
+                            <div class="game-item" draggable="true" data-type="land" title="قرد">🐒</div>
+                            <div class="game-item" draggable="true" data-type="sea" title="سلحفاة بحرية">🐢</div>
+                        </div>
+                    </div>
+
+                    <div class="win-message" id="winMsg">
+                        <div style="font-size: 90px;">🏆</div>
+                        <h3>أنت خبير حيوانات رائع!</h3>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>لقد نجحت في إعادة جميع الحيوانات إلى بيئتها الصحيحة.</p>
+                        <button onclick="resetGame()" class="nav-btn" style="position:static; width:auto; height:auto; padding:10px 30px; border-radius:30px; opacity:1;">العب مجدداً <i class="fas fa-redo"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="page" id="p12">
+                <h2>نهاية الرحلة 🌟</h2>
+                <div class="story-img-container" style="height: 240px;">
+                     <img src="image/end.png" class="story-img" alt="النهاية">
+                </div>
+                <p id="txt12">شكراً لكم يا أصدقاء على هذه الرحلة الممتعة! تذكروا دائماً أن تحبوا الحيوانات وتحافظوا على كوكبنا الجميل.</p>
+                <button onclick="location.reload()" class="nav-btn" style="position:static; width:auto; height:auto; padding:12px 35px; border-radius:30px; margin-top: 20px; opacity:1;">
+                    إعادة قراءة القصة <i class="fas fa-book-open"></i>
+                </button>
+            </div>
+
+            <button class="nav-btn next-btn" onclick="flipNext()" title="الصفحة التالية"><i class="fas fa-chevron-left"></i></button>
+            <button class="nav-btn prev-btn" onclick="flipPrev()" title="الصفحة السابقة"><i class="fas fa-chevron-right"></i></button>
+
+        </div>
+    </div>
+
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal('profileModal')">X</button>
+            <h2 style="color:var(--text-color); margin-bottom: 20px;"><i class="fas fa-id-badge" style="color: var(--primary-color);"></i> بيانات الطالبة</h2>
+            <div class="id-card">
+                <h3><i class="fas fa-user-graduate"></i> الاسم: داليا محمود السيد شاهين</h3>
+    
+                <h3><strong><i class="fas fa-layer-group"></i> الفرقة:</strong> الثالثة</h3>
+                <h3><strong><i class="fas fa-laptop-code"></i> التخصص:</strong> تكنولوجيا التعليم</h3>
+                <h3><strong><i class="fas fa-book-reader"></i> المقرر:</strong> القراءة الإلكترونية</h3>
+            </div>
+        </div>
+    </div>
+
+    <div id="specsModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal('specsModal')">X</button>
+            <h2 style="margin-bottom:20px;"><i class="fas fa-clipboard-list" style="color: var(--primary-color);"></i> بطاقة توصيف المشروع</h2>
+            <table class="info-table">
+                <tr>
+                    <td><i class="fas fa-heading"></i> عنوان المشروع</td>
+                    <td>كتاب "عالم الحيوان" التفاعلي</td>
+                </tr>
+                <tr>
+                    <td><i class="fas fa-bullseye"></i> الهدف العام</td>
+                    <td>تنمية الوعي البيئي والتعرف على الحيوانات للأطفال.</td>
+                </tr>
+                <tr>
+                    <td><i class="fas fa-users"></i> الفئة المستهدفة</td>
+                    <td>أطفال مرحلة رياض الأطفال / الابتدائي.</td>
+                </tr>
+                <tr>
+                    <td><i class="fas fa-code"></i> البرامج المستخدمة</td>
+                    <td>Visual Studio Code (HTML5, CSS3, JavaScript).</td>
+                </tr>
+                <tr>
+                    <td><i class="fas fa-box-open"></i> نوع المنتج</td>
+                    <td>كتاب إلكتروني تفاعلي (Interactive E-Book).</td>
+                </tr>
+                <tr>
+                    <td><i class="fas fa-cubes"></i> مكونات المحتوى</td>
+                    <td>12 صفحة (نصوص، صور، صوت، فيديو، لعبة تعليمية).</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+   <script src="script.js"></script>
+
+</body>
+</html>
